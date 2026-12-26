@@ -1,29 +1,36 @@
-# Nikita Chobotov · Unity & C# Developer
+<p align="center">
+  <img src="./assets/alpine.webp" width="100%" alt="Nikita Chobotov · Unity &amp; C# Developer">
+</p>
 
-[**Portfolio**](https://chobotov.github.io/) &nbsp;·&nbsp; [Work experience](https://chobotov.github.io/#Experience) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nikita-chobotov-065b68193/) &nbsp;·&nbsp; [Telegram](https://t.me/Chobotov)
+<p align="center">
+  <a href="https://chobotov.github.io/"><img height="38" alt="Portfolio" src="./assets/portfolio.svg"></a>
+  <a href="https://chobotov.github.io/#Experience"><img height="38" alt="Experience" src="./assets/experience.svg"></a>
+  <a href="https://www.linkedin.com/in/nikita-chobotov-065b68193/"><img height="38" alt="LinkedIn" src="./assets/linkedin.svg"></a>
+  <a href="https://t.me/Chobotov"><img height="38" alt="Telegram" src="./assets/telegram.svg"></a>
+</p>
 
-I’ve spent **5+ years building games commercially** for mobile, VR and the web. I work on gameplay, performance and Unity editor tools. As the lead developer on **Endless Lands**, I helped take our idle RPG from concept to beta in **two months**.
+I build **gameplay systems and Unity editor tools** for mobile, VR and WebGL. In **5+ years of commercial development**, I’ve worked on everything from multiplayer VR calibration to mobile RPGs. I led development on **Endless Lands**, where our team went from concept to beta in **two months**.
 
-## Selected commercial work
+## <img src="./assets/gamepad.svg" width="30" align="absmiddle" alt=""> Commercial games
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://chobotov.github.io/#Featured"><img src="https://raw.githubusercontent.com/Chobotov/chobotov.github.io/master/img/vr-arena.png" width="100%" alt="First-person view of the container yard in Black Bears VR Arena"></a>
 <br><br>
-<strong>Black Bears VR Arena</strong> · VR
+<strong>Black Bears VR Arena</strong> &nbsp; <code>VR</code>
 <p>I optimized the 3D environments to raise frame rates by <strong>50%</strong> and built a calibration system that aligns players’ headsets to a shared point in the physical arena.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://chobotov.github.io/#Featured"><img src="https://raw.githubusercontent.com/Chobotov/chobotov.github.io/master/img/railroad-empire.png" width="100%" alt="Steam train passing a factory in RailRoad Empire"></a>
 <br><br>
-<strong>RailRoad Empire</strong> · Mobile
+<strong>RailRoad Empire</strong> &nbsp; <code>Mobile</code>
 <p>At Azur Games, I took a gameplay feature from design through production integration, wrote unit tests for critical systems and helped ship hotfixes.</p>
 </td>
 </tr>
 </table>
 
-## Code samples
+## <img src="./assets/terminal.svg" width="30" align="absmiddle" alt=""> Code samples
 
 | Project | Where to start |
 | --- | --- |
@@ -33,4 +40,8 @@ I’ve spent **5+ years building games commercially** for mobile, VR and the web
 | [**Project-I**](https://github.com/Chobotov/Project-I) | Trace input, movement and jump animations through the [2.5D platformer controller](https://github.com/Chobotov/Project-I/blob/master/Project-I/Assets/_src/4-Scripts/Runtime/Game/Player/PlayerController.cs). |
 | [**Yohoho**](https://github.com/Chobotov/Yohoho-Test) | See how [LeoECS and VContainer](https://github.com/Chobotov/Yohoho-Test/blob/master/Assets/_src/5%20-%20Scripts/Runtime/App/Ecs/EcsStartup.cs) separate frame updates from physics ticks in a gameplay exercise. |
 
-**Unity toolkit** &nbsp; VContainer · Zenject · UniTask · Addressables · LeoECS · Unity Profiler · Memory Profiler
+## <img src="./assets/tools.svg" width="30" align="absmiddle" alt=""> Unity toolkit
+
+**Architecture** &nbsp; `VContainer` &nbsp; `Zenject` &nbsp; `LeoECS` &nbsp; `Morpeh`<br>
+**Runtime** &nbsp; `UniTask` &nbsp; `UniRx` &nbsp; `Addressables` &nbsp; `DOTween`<br>
+**Performance** &nbsp; `Unity Profiler` &nbsp; `Memory Profiler`
