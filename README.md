@@ -42,6 +42,10 @@ I build **gameplay systems and Unity editor tools** for mobile, VR and WebGL. In
 
 ## <img src="./assets/tools.svg" width="30" align="absmiddle" alt=""> Skills & tools
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,unity,dotnet,git,github,python,js&amp;perline=7" alt="C#, Unity, .NET, Git, GitHub, Python, JavaScript">
+</p>
+
 **Architecture** &nbsp; `VContainer`  `Zenject`  `LeoECS`  `Morpeh`<br>
 **Runtime** &nbsp; `UniTask`  `UniRx`  `Addressables`  `DOTween`<br>
 **Performance** &nbsp; `Unity Profiler`  `Memory Profiler`<br>
