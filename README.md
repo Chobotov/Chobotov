@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://chobotov.github.io/"><img height="38" alt="Portfolio" src="./assets/portfolio.svg"></a>
-  <a href="https://chobotov.github.io/#Experience"><img height="38" alt="Experience" src="./assets/experience.svg"></a>
-  <a href="https://www.linkedin.com/in/nikita-chobotov-065b68193/"><img height="38" alt="LinkedIn" src="./assets/linkedin.svg"></a>
-  <a href="https://t.me/Chobotov"><img height="38" alt="Telegram" src="./assets/telegram.svg"></a>
+  <a href="https://chobotov.github.io/"><img height="40" alt="Portfolio" src="./assets/portfolio.svg"></a>
+  <a href="https://chobotov.github.io/#Experience"><img height="40" alt="Experience" src="./assets/experience.svg"></a>
+  <a href="https://www.linkedin.com/in/nikita-chobotov-065b68193/"><img height="40" alt="LinkedIn" src="./assets/linkedin.svg"></a>
+  <a href="https://t.me/Chobotov"><img height="40" alt="Telegram" src="./assets/telegram.svg"></a>
 </p>
 
 I build **gameplay systems and Unity editor tools** for mobile, VR and WebGL. In **5+ years of commercial development**, I’ve worked on everything from multiplayer VR calibration to mobile RPGs. I led development on **Endless Lands**, where our team went from concept to beta in **two months**.
@@ -40,8 +40,9 @@ I build **gameplay systems and Unity editor tools** for mobile, VR and WebGL. In
 | [**Project-I**](https://github.com/Chobotov/Project-I) | Trace input, movement and jump animations through the [2.5D platformer controller](https://github.com/Chobotov/Project-I/blob/master/Project-I/Assets/_src/4-Scripts/Runtime/Game/Player/PlayerController.cs). |
 | [**Yohoho**](https://github.com/Chobotov/Yohoho-Test) | See how [LeoECS and VContainer](https://github.com/Chobotov/Yohoho-Test/blob/master/Assets/_src/5%20-%20Scripts/Runtime/App/Ecs/EcsStartup.cs) separate frame updates from physics ticks in a gameplay exercise. |
 
-## <img src="./assets/tools.svg" width="30" align="absmiddle" alt=""> Unity toolkit
+## <img src="./assets/tools.svg" width="30" align="absmiddle" alt=""> Skills & tools
 
-**Architecture** &nbsp; `VContainer` &nbsp; `Zenject` &nbsp; `LeoECS` &nbsp; `Morpeh`<br>
-**Runtime** &nbsp; `UniTask` &nbsp; `UniRx` &nbsp; `Addressables` &nbsp; `DOTween`<br>
-**Performance** &nbsp; `Unity Profiler` &nbsp; `Memory Profiler`
+**Architecture** &nbsp; `VContainer`  `Zenject`  `LeoECS`  `Morpeh`<br>
+**Runtime** &nbsp; `UniTask`  `UniRx`  `Addressables`  `DOTween`<br>
+**Performance** &nbsp; `Unity Profiler`  `Memory Profiler`<br>
+**AI-assisted development** &nbsp; `ChatGPT`  `Codex`  `Claude Code`  `Gemini`  `DeepSeek`  `Qwen`  `Ollama`
