@@ -1,85 +1,36 @@
-<div align="center">
+# Nikita Chobotov · Unity & C# Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:263238,100:455A64&height=190&section=header&text=Nikita%20Chobotov&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Unity%20Developer%20%7C%20C%23%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Nikita Chobotov — Unity Developer" />
+[**Portfolio**](https://chobotov.github.io/) &nbsp;·&nbsp; [Work experience](https://chobotov.github.io/#Experience) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nikita-chobotov-065b68193/) &nbsp;·&nbsp; [Telegram](https://t.me/Chobotov)
 
-<a href="https://chobotov.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-455A64?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/nikita-chobotov-065b68193/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Chobotov"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+I’ve spent **5+ years building games commercially** for mobile, VR and the web. I work on gameplay, performance and Unity editor tools. As the lead developer on **Endless Lands**, I helped take our idle RPG from concept to beta in **two months**.
 
-</div>
+## Selected commercial work
 
-## About
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chobotov.github.io/#Featured"><img src="https://raw.githubusercontent.com/Chobotov/chobotov.github.io/master/img/vr-arena.png" width="100%" alt="First-person view of the container yard in Black Bears VR Arena"></a>
+<br><br>
+<strong>Black Bears VR Arena</strong> · VR
+<p>I optimized the 3D environments to raise frame rates by <strong>50%</strong> and built a calibration system that aligns players’ headsets to a shared point in the physical arena.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://chobotov.github.io/#Featured"><img src="https://raw.githubusercontent.com/Chobotov/chobotov.github.io/master/img/railroad-empire.png" width="100%" alt="Steam train passing a factory in RailRoad Empire"></a>
+<br><br>
+<strong>RailRoad Empire</strong> · Mobile
+<p>At Azur Games, I took a gameplay feature from design through production integration, wrote unit tests for critical systems and helped ship hotfixes.</p>
+</td>
+</tr>
+</table>
 
-Unity developer with **5+ years of commercial experience** building games and interactive applications.
+## Code samples
 
-My work spans gameplay and application systems, reusable Unity modules, VR experiences, and browser-focused game projects. I enjoy solving engineering problems, shaping maintainable architecture, and improving development workflows.
+| Project | Where to start |
+| --- | --- |
+| [**WebGameTemplate**](https://github.com/Chobotov/WebGameTemplate) | Follow the [Unity startup sequence](https://github.com/Chobotov/WebGameTemplate/blob/main/Template/Assets/_Core/5%20-%20Scripts/Runtime/EntryPoint/AppController.cs) from dependency injection to the first screen, or explore the [build settings editor](https://github.com/Chobotov/WebGameTemplate/blob/main/Template/Assets/_Core/5%20-%20Scripts/Editor/Utils/Build/AdvancedBuildTool.cs). |
+| [**QuietCinema**](https://github.com/Chobotov/QuietCinema) | Compare how the [C# player](https://github.com/Chobotov/QuietCinema/blob/main/Videoplayer/Videoplayer/Services/SmartAudioProcessor.cs) and [browser AudioWorklet](https://github.com/Chobotov/QuietCinema/blob/main/Videoplayer/DevBrowserExtension/balance-processor.js) balance quiet dialogue and loud scenes. |
+| [**Suika Game Engine**](https://github.com/Chobotov/suika-game-engine) | See how the [merge controller](https://github.com/Chobotov/suika-game-engine/blob/main/Assets/_src/4-Scripts/Runtime/Game/MergeController.cs) handles collisions, scoring and animation in a Unity WebGL prototype. |
+| [**Project-I**](https://github.com/Chobotov/Project-I) | Trace input, movement and jump animations through the [2.5D platformer controller](https://github.com/Chobotov/Project-I/blob/master/Project-I/Assets/_src/4-Scripts/Runtime/Game/Player/PlayerController.cs). |
+| [**Yohoho**](https://github.com/Chobotov/Yohoho-Test) | See how [LeoECS and VContainer](https://github.com/Chobotov/Yohoho-Test/blob/master/Assets/_src/5%20-%20Scripts/Runtime/App/Ecs/EcsStartup.cs) separate frame updates from physics ticks in a gameplay exercise. |
 
-- **Main focus:** Unity, C#, game architecture and performance-conscious development.
-- **Platforms:** Mobile, VR/XR and WebGL.
-- **Interests:** reusable tools, modular systems, profiling and optimization.
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,unity,dotnet,git,github,python,js&perline=7" alt="Technology icons" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Unity%20Profiler-333333?style=flat-square&logo=unity&logoColor=white" alt="Unity Profiler" />
-<img src="https://img.shields.io/badge/Memory%20Profiler-333333?style=flat-square&logo=unity&logoColor=white" alt="Memory Profiler" />
-<img src="https://img.shields.io/badge/Addressables-333333?style=flat-square&logo=unity&logoColor=white" alt="Addressables" />
-<img src="https://img.shields.io/badge/UniTask-333333?style=flat-square" alt="UniTask" />
-<img src="https://img.shields.io/badge/VContainer-333333?style=flat-square" alt="VContainer" />
-
-</div>
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [Suika Game Engine](https://github.com/Chobotov/suika-game-engine) | Work-in-progress Unity WebGL project with configurable merge-game mechanics. |
-| [WebGameTemplate](https://github.com/Chobotov/WebGameTemplate) | Reusable foundation for Unity browser-game development. |
-| [Module-Router](https://github.com/Chobotov/Module-Router) | Screen and scene routing module for Unity. |
-| [Module-DI](https://github.com/Chobotov/Module-DI) | Lightweight dependency injection module. |
-| [Module-GameLifeCycle](https://github.com/Chobotov/Module-GameLifeCycle) | Centralized Update, FixedUpdate and LateUpdate handling. |
-| [Module-ConfigsProvider](https://github.com/Chobotov/Module-ConfigsProvider) | ScriptableObject-based configuration provider. |
-
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/Chobotov">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chobotov&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="Nikita's GitHub statistics" />
-</a>
-<a href="https://github.com/Chobotov">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chobotov&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Chobotov&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Chobotov&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies" />
-
-</div>
-
-## Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chobotov&theme=github-compact&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-[**Portfolio**](https://chobotov.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/nikita-chobotov-065b68193/) · [**GitHub**](https://github.com/Chobotov)
-
-<sub>Thanks for visiting my profile.</sub>
-
-</div>
+**Unity toolkit** &nbsp; VContainer · Zenject · UniTask · Addressables · LeoECS · Unity Profiler · Memory Profiler
